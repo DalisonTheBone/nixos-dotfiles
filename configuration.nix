@@ -3,10 +3,12 @@
 {
   imports = [
     inputs.disko.nixosModules.disko
+    inputs.home-manager.nixosModules.default
     ./hardware/disko.nix
     ./hardware/hardware-configuration.nix
     ./users.nix
     ./networking.nix
+    ./power.nix/
   ];
 
   # nix settings
@@ -21,5 +23,13 @@
 
   # Firmware
   hardware.enableRedistributableFirmware = true;
+
+  # Home-manager setup
+  home-manager = {
+    extraSpecialArgs = { inherit inputs; };
+    users = {
+      "dalaison" = import ./homemgr/main.nix;
+    };
+  };
 
 }
