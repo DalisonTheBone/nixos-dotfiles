@@ -36,9 +36,9 @@
   };
 
   # shells
-  programs.fish.enable = true;
   programs.bash.enable = true;
-
+  programs.fish.enable = true;
+  users.users.dalaison.shell = pkgs.fish;
   # Audio
   services.pipewire = {
     enable = true;

@@ -9,7 +9,7 @@
     enable = true;
     loginShellInit = ''
       if test -z "$WAYLAND_DISPLAY"; and test (tty) = /dev/tty1
-        exec Hyprland
+        exec start-hyprland
       end
     '';
   };
