@@ -1,4 +1,7 @@
 { pkgs, ... }: {
   programs.hyprland.enable = true;
-  programs.regreet.enable = true;
+  services.greetd.settings.initial_session = {
+    command = "Hyprland";
+    user = "dalaison";
+  };
 }
