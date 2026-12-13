@@ -11,6 +11,7 @@
     ./power.nix
     ./boot.nix
     ./apps.nix
+    ./desktop.nix
   ];
  
   # nix settings
