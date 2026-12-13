@@ -9,6 +9,7 @@
     ./users.nix
     ./networking.nix
     ./power.nix
+    ./boot.nix
   ];
  
   # nix settings
