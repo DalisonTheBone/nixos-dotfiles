@@ -3,6 +3,7 @@
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
+    nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
 
     disko.url = "github:nix-community/disko";
     disko.inputs.nixpkgs.follows = "nixpkgs";
@@ -18,13 +19,16 @@
 
   };
 
-  outputs = { nixpkgs, ... }@inputs: {
+  outputs = { nixpkgs, nixpkgs-unstable, ... }@inputs:
+  let
+    system = "x86_64-linux";
+    pkgs-unstable = import nixpkgs-unstable { inherit system; config.allowUnfree = true; };
+  in {
     nixosConfigurations.vm = nixpkgs.lib.nixosSystem {
-      system = "x86_64-linux";
-      specialArgs = { inherit inputs; };
-      modules = [ 
-        ./configuration.nix 
-        inputs.home-manager.nixosModules.default
+      inherit system;
+      specialArgs = { inherit inputs pkgs-unstable; };
+      modules = [
+        ./configuration.nix
         inputs.nixos-hardware.nixosModules.lenovo-thinkpad-e14-intel-gen2
       ];
     };

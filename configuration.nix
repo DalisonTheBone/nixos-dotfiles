@@ -8,7 +8,7 @@
     ./hardware/hardware-configuration.nix
     ./users.nix
     ./networking.nix
-    ./power.nix/
+    ./power.nix
   ];
  
   # nix settings
@@ -31,5 +31,24 @@
       "dalaison" = import ./homemgr/main.nix;
     };
   };
+
+  # Audio
+  services.pipewire = {
+    enable = true;
+    alsa.enable = true;
+    pulse.enable = true;
+  };
+
+  # shell
+  environment.shellAliases = {
+    nrs = "sudo nixos-rebuild switch --flake /etc/nixos#vm";
+  };
+
+  # misc
+  time.timeZone = "America/St_Johns";
+  services.fstrim.enable = true;
+  services.fwupd.enable = true;
+
+  system.stateVersion = "26.11";
 
 }
