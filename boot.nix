@@ -1,10 +1,6 @@
 { ... }: {
   boot = {
-    initrd = {
-      systemd.enable = true;
-      verbose = false;
-      kernelModules = [ "i915" ];
-    };
+    initrd.kernelModules = [ "i915" ];
 
     plymouth = {
       enable = true;
