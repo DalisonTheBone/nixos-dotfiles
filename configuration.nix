@@ -35,6 +35,10 @@
     };
   };
 
+  # shells
+  programs.fish.enable = true;
+  programs.bash.enable = true;
+
   # Audio
   services.pipewire = {
     enable = true;
