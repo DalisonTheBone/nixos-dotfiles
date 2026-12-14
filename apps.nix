@@ -3,7 +3,7 @@
     pkgs.git
     pkgs.kitty
     pkgs.code
-    pkgs.dolphin
+    pkgs.kdePackages.dolphin
   ];
 
 }
