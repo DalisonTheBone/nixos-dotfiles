@@ -13,6 +13,6 @@
   stylix.polarity = "dark";
 
   # hyprpaper
-  services.hyprpaper.enable = true;
+  #services.hyprpaper.enable = true;
 
 }
