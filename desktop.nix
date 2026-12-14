@@ -12,4 +12,6 @@
   stylix.image = ./homemgr/wallpapers/main.jpg;
   stylix.polarity = "dark";
 
+  stylix.targets.hyprland.enable = false;
+
 }
