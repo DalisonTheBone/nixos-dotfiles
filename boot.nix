@@ -4,7 +4,7 @@
 
     plymouth = {
       enable = true;
-      theme = "spinner";
+    # theme = "spinner"; # had to comment out to hopefuly fix stylix
     };
 
     consoleLogLevel = 3;
