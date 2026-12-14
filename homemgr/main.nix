@@ -5,6 +5,10 @@
   home.stateVersion = "26.11";
   programs.home-manager.enable = true;
 
+  # sym links
+  xdg.configFile."hypr".source = config.lib.file.mkOutOfStoreSymlink "/etc/nixos/homemgr/hypr";
+
+  # auto start hyprland for fish
   programs.fish = {
     enable = true;
     loginShellInit = ''
