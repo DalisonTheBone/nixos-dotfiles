@@ -17,7 +17,7 @@
       url = "github:NixOS/nixos-hardware/master";
     };
 
-    stylix.url = "github:nix-community/stylix";
+    stylix.url = "github:nix-community/stylix/release-26.11";
     stylix.inputs.nixpkgs.follows = "nixpkgs";
 
   };
@@ -32,7 +32,7 @@
       specialArgs = { inherit inputs pkgs-unstable; };
       modules = [
         ./configuration.nix
-        stylix.nixosModules.stylix
+        inputs.stylix.nixosModules.stylix
         inputs.nixos-hardware.nixosModules.lenovo-thinkpad-e14-intel-gen2
       ];
     };
