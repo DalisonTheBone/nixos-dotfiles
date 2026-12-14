@@ -3,16 +3,17 @@
 local Env = {
     XCURSOR_SIZE = "24";
     HYPRCURSOR_SIZE = "24";
-    QT_QPA_PLATFORMTHEME = "qt6ct";
+    --QT_QPA_PLATFORMTHEME = "qt6ct";
     --GTK_THEME = "Adwaita:dark";
 }
 
 -- Startup
 local StartupCommands = {
-    "hyprpaper";
+    --"hyprpaper";
     --"/usr/lib/polkit-kde-authentication-agent-1 &";
     --"ashell";
     "systemctl --user restart xdg-desktop-portal-hyprland";
+    --"systemctl --user start hyprpolkitagent";
     "dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP";
     "systemctl --user import-environment WAYLAND_DISPLAY XDG_CURRENT_DESKTOP";
 }

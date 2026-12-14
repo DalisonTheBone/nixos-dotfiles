@@ -20,4 +20,9 @@
 
   stylix.targets.hyprland.enable = false;
 
+  # start polkit
+  services.hyprpolkitagent.enable = true;
+
+  services.hyprpaper.enable = true; # hyprpaper start hopefuly
+
 }

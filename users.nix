@@ -6,7 +6,7 @@
     isNormalUser = true;
     home = "/home/dalaison";
     description = "main user";
-    extraGroups = [ "wheel" "networkmanager" ];
+    extraGroups = [ "wheel" "networkmanager" "libvirtd" ];
     initialPassword = "password";
 
   };

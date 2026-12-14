@@ -2,8 +2,8 @@
 
     # services
     environment.systemPackages = [
-      pkgs.tlp
-      pkgs.tlp-pd
+      #pkgs.tlp
+      #pkgs.tlp-pd
     ];
 
     # battery

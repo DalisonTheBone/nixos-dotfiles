@@ -45,17 +45,46 @@
     alsa.enable = true;
     pulse.enable = true;
   };
+  services.pipewire.jack.enable = true;
 
   # shell
   environment.shellAliases = {
-    nrs = "sudo nixos-rebuild switch --flake /etc/nixos#vm";
+    nrs = "sudo nixos-rebuild switch --flake /etc/nixos#nixos";
   };
 
   # misc
   time.timeZone = "America/St_Johns";
+  i18n.defaultLocale = "en_CA.UTF-8";.
   services.fstrim.enable = true;
   services.fwupd.enable = true;
 
+  ## nix
   system.stateVersion = "26.11";
+  nixpkgs.config.allowUnfree = true;
+  nix.gc = { automatic = true; dates = "weekly"; options = "--delete-older-than 7d"; };
+  programs.nix-ld.enable = true;
+  programs.appimage.enable = true;
+  binfmt = true;
+
+  ## apps & services
+  security.polkit.enable = true;
+  hardware.graphics.enable = true;
+  services.flatpak.enable = true;
+
+  ## VM
+  virtualisation.libvirtd.enable = true;
+  programs.virt-manager.enable = true;
+
+  ## Mounting
+  services.udisks2.enable = true;
+  services.gvfs.enable = true;
+  boot.supportedFilesystems = [ "ntfs" ];
+
+  ## disk
+  services.smartd = {
+    enable = true;
+    autodetect = true;
+  };    
+
 
 }
