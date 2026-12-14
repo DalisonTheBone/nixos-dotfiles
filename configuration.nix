@@ -64,7 +64,7 @@
   nix.gc = { automatic = true; dates = "weekly"; options = "--delete-older-than 7d"; };
   programs.nix-ld.enable = true;
   programs.appimage.enable = true;
-  binfmt = true;
+  programs.appimage.binfmt = true;
 
   ## apps & services
   security.polkit.enable = true;
