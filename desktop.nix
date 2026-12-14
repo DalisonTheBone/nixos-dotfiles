@@ -12,6 +12,7 @@
   stylix.image = ./homemgr/wallpapers/main.jpg;
   stylix.polarity = "dark";
 
-  
+  # hyprpaper
+  services.hyprpaper.enable = true;
 
 }

@@ -4,6 +4,7 @@
     pkgs.kitty
     pkgs.code
     pkgs.kdePackages.dolphin
+    pkgs.hyprpaper
   ];
 
 }
