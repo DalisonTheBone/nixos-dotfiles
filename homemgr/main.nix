@@ -23,6 +23,6 @@
   # start polkit
   services.hyprpolkitagent.enable = true;
 
-  services.hyprpaper.enable = true; # hyprpaper start hopefuly
+  # services.hyprpaper.enable = true; # hyprpaper start hopefuly
 
 }

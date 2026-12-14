@@ -41,7 +41,7 @@
     pkgs.yt-dlp
 
     ## gaming
-    pkgs.wineWowPackages.stable
+    pkgs.wineWow64Packages.stable
     pkgs.winetricks
     pkgs.umu-launcher
     pkgs.atlauncher 

@@ -39,13 +39,14 @@
   programs.bash.enable = true;
   programs.fish.enable = true;
   users.users.dalaison.shell = pkgs.fish;
+
   # Audio
   services.pipewire = {
     enable = true;
     alsa.enable = true;
     pulse.enable = true;
   };
-  services.pipewire.jack.enable = true;
+  #services.pipewire.jack.enable = true;
 
   # shell
   environment.shellAliases = {
