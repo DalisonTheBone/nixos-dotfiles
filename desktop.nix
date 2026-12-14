@@ -13,7 +13,7 @@
   stylix.polarity = "dark";
 
   stylix.cursor = {
-    package = adwaita-icon-theme;
+    package = pkgs.adwaita-icon-theme;
     name = "Adwaita";
     size = 24;
   };
