@@ -68,7 +68,7 @@
       pkgs.liberation_ttf
       pkgs.dejavu_fonts
       pkgs.nerd-fonts.jetbrains-mono
-    ]
+    ];
   };
 
 }
