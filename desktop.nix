@@ -12,6 +12,12 @@
   stylix.image = ./homemgr/wallpapers/main.jpg;
   stylix.polarity = "dark";
 
+  stylix.cursor = {
+    package = adwaita-icon-theme;
+    name = "Adwaita";
+    size = 24;
+  };
+
   # hyprpaper
   #services.hyprpaper.enable = true;
 
