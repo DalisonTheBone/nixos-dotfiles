@@ -54,7 +54,7 @@
 
   # misc
   time.timeZone = "America/St_Johns";
-  i18n.defaultLocale = "en_CA.UTF-8";.
+  i18n.defaultLocale = "en_CA.UTF-8";
   services.fstrim.enable = true;
   services.fwupd.enable = true;
 
