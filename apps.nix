@@ -28,6 +28,7 @@
     pkgs.grimblast
     pkgs.fuzzel
     pkgs-unstable.noctalia
+    pkgs.btop
 
     ## ctl
     pkgs.brightnessctl
