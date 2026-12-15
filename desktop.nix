@@ -10,6 +10,7 @@
   # stylix
   stylix.enable = true;
   stylix.image = ./homemgr/wallpapers/20241005_181156.jpg;
+  stylix.base16Scheme = "${pkgs.base16-schemes}/share/themes/github-dark.yaml";
   stylix.targets.limine.image.enable = false;
   stylix.polarity = "dark";
 

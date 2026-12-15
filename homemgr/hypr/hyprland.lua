@@ -9,7 +9,7 @@ local Env = {
 
 -- Startup
 local StartupCommands = {
-    --"hyprpaper";
+    "hyprpaper";
     "noctalia";
     --"/usr/lib/polkit-kde-authentication-agent-1 &";
     --"ashell";

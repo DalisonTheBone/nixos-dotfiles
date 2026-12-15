@@ -7,6 +7,11 @@
     # theme = "spinner"; # had to comment out to hopefuly fix stylix
     };
 
+    loader.limine.style = {
+      wallpapers = lib.mkForce [ ];
+      backdrop = lib.mkForce config.lib.stylix.colors.base00;
+    };
+
     consoleLogLevel = 3;
     kernelParams = [
       "quiet"
