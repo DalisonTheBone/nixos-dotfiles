@@ -31,7 +31,7 @@ local Keybinds = {
 
     apps = {
         {"E", "dolphin"};
-        {"R", "hyprlauncher"};
+        {"R", "rofi"};
         {"Q", "kitty"};
         {"S", "spotify-launcher"};
         {"D", "discord"};

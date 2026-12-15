@@ -26,6 +26,8 @@
 
     ## system
     pkgs.grimblast
+    pkgs.rofi
+    pkgs-unstable.noctalia
 
     ## ctl
     pkgs.brightnessctl
