@@ -71,6 +71,7 @@
   security.polkit.enable = true;
   hardware.graphics.enable = true;
   services.flatpak.enable = true;
+  programs.fuzzel.enable = true;
 
   ## VM
   virtualisation.libvirtd.enable = true;
