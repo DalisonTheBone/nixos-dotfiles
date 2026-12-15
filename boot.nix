@@ -1,4 +1,4 @@
-{ ... }: {
+{ lib, ... }: {
   boot = {
     initrd.kernelModules = [ "i915" ];
 
