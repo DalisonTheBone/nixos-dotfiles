@@ -10,6 +10,7 @@ local Env = {
 -- Startup
 local StartupCommands = {
     "hyprpaper";
+    "noctalia";
     --"/usr/lib/polkit-kde-authentication-agent-1 &";
     --"ashell";
     "systemctl --user restart xdg-desktop-portal-hyprland";
