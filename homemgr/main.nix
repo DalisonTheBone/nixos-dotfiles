@@ -19,7 +19,8 @@
   };
 
   stylix.targets.hyprland.enable = false;
-  programs.fuzzel.enable = true;   
+  programs.fuzzel.enable = true;
+  programs.kitty.enable = true;
   stylix.targets.fuzzel.colors.enable = true;
   stylix.opacity.terminal = 0.75;
   stylix.targets.kitty.enable = true;
