@@ -19,6 +19,7 @@
   };
 
   stylix.targets.hyprland.enable = false;
+  programs.fuzzel.enable = true;   
   stylix.targets.fuzzel.colors.enable = true;
 
   # start polkit
