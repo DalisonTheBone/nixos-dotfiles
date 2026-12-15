@@ -26,7 +26,7 @@
 
     ## system
     pkgs.grimblast
-    pkgs.rofi
+    pkgs.fuzzel
     pkgs-unstable.noctalia
 
     ## ctl

@@ -32,7 +32,7 @@ local Keybinds = {
 
     apps = {
         {"E", "dolphin"};
-        {"R", "rofi"};
+        {"R", "fuzzel"};
         {"Q", "kitty"};
         {"S", "spotify-launcher"};
         {"D", "discord"};
