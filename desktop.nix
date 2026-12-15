@@ -9,7 +9,7 @@
 
   # stylix
   stylix.enable = true;
-  stylix.image = ./homemgr/wallpapers/wen.jpg;
+  stylix.image = ./homemgr/wallpapers/20241005_181156.jpg;
   stylix.polarity = "dark";
 
   stylix.cursor = {
