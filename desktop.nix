@@ -18,6 +18,8 @@
     size = 24;
   };
 
+  stylix.targets.fuzzel.colors.enable = true;
+
   # hyprpaper
   #services.hyprpaper.enable = true;
 
