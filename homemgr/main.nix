@@ -21,6 +21,7 @@
   stylix.targets.hyprland.enable = false;
   programs.fuzzel.enable = true;   
   stylix.targets.fuzzel.colors.enable = true;
+  stylix.opacity.terminal = 0.75;
 
   # start polkit
   services.hyprpolkitagent.enable = true;
