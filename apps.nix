@@ -10,6 +10,7 @@
     pkgs.brave
     pkgs.kdePackages.kate
     pkgs.kdePackages.ark
+    
     (pkgs.discord.override {
       unwrappedDiscord = pkgs.discord.unwrappedDiscord.overrideAttrs (old: {
         nativeBuildInputs = old.nativeBuildInputs ++ [ pkgs.jq ];
@@ -23,7 +24,7 @@
         '';
       });
     })
-
+    
     ## system
     pkgs.grimblast
     pkgs.fuzzel

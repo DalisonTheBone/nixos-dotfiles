@@ -20,6 +20,12 @@
     stylix.url = "github:nix-community/stylix/release-26.11";
     stylix.inputs.nixpkgs.follows = "nixpkgs";
 
+    # network manager
+    nmrs-gui = {
+      url = "github:freedesktop-rs/nmrs-gui";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
   };
 
   outputs = { nixpkgs, nixpkgs-unstable, ... }@inputs:
