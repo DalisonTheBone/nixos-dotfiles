@@ -38,7 +38,7 @@ local Keybinds = {
         {"D", "discord"};
         {"Z", "brave"};
         {"X", "code"};
-        {"N", "nmrs-gui"};
+        {"N", "nmrs-gui --toggle --app-id nmrs-popup --layout compact"};
 
         {"L", "hyprlock"};
         {"SHIFT + L", "systemctl poweroff"};

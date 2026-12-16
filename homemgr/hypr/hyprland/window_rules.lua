@@ -45,3 +45,9 @@ hl.window_rule({
     },
     opacity = 0.85
 })
+
+hl.window_rule({
+  match = { class = "^nmrs-popup$" },
+  float = true,
+  size = { 400, 560 },
+})
