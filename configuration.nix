@@ -38,7 +38,6 @@
   # shells
   programs.bash.enable = true;
   programs.fish.enable = true;
-  users.users.dalaison.shell = pkgs.fish;
 
   # Audio
   services.pipewire = {
@@ -51,7 +50,9 @@
   # shell
   environment.shellAliases = {
     nrs = "sudo nixos-rebuild switch --flake /etc/nixos#nixos";
+    ff = "fastfetch";
   };
+  programs.fish.interactiveShellInit = ''
 
   # misc
   time.timeZone = "America/St_Johns";

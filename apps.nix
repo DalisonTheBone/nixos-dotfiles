@@ -30,6 +30,7 @@
     pkgs.fuzzel
     pkgs-unstable.noctalia
     pkgs.btop
+    pkgs.fastfetch
 
     ## ctl
     pkgs.brightnessctl
