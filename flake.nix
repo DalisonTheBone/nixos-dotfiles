@@ -40,7 +40,11 @@
         ./configuration.nix
         inputs.stylix.nixosModules.stylix
         inputs.nixos-hardware.nixosModules.lenovo-thinkpad-e14-intel-gen2
-        inputs.nmrs-gui.packages.${system}.default
+        ({ pkgs, ... }: {
+          environment.systemPackages = [
+            inputs."nmrs-gui".packages.${pkgs.stdenv.hostPlatform.system}.default
+          ];
+        })
       ];
     };
   };
