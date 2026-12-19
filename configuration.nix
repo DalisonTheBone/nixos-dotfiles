@@ -52,7 +52,7 @@
     nrs = "sudo nixos-rebuild switch --flake /etc/nixos#nixos";
     ff = "fastfetch";
   };
-  programs.fish.interactiveShellInit = '';
+  programs.fish.interactiveShellInit = "";
 
   # misc
   time.timeZone = "America/St_Johns";
